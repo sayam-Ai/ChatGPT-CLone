@@ -1,0 +1,66 @@
+.sidebarContainer {
+  min-width: 260px;
+  color: white;
+  background-color: rgb(14, 13, 13);
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.topIcon {
+  display:flex;
+}
+
+.appIcon {
+  width: 40px;
+  height: 40px;
+  margin: 10px 0 10px 10px;
+  color: white;
+}
+
+.closeIcon {
+  width: 35px;
+  height: 35px;
+  margin: 15px 10px 10px auto;
+  color: white;
+  padding: 5px;
+}
+
+.appIcon:hover {
+  cursor: pointer;
+  background-color: #4d4848;
+  border-radius: 10px;
+}
+
+.closeIcon:hover {
+  cursor: pointer;
+  background-color: #4d4848;
+  border-radius: 10px;
+}
+
+.sidebarMenu ul{
+  list-style: none;
+  margin: 30px 0 0 0px;
+  padding-left: 10px; 
+}
+
+.sidebarMenu ul li {
+  margin: 15px 0;
+  padding: 5px;
+}
+
+.menuIcon {
+  width: 25px;
+  height: 25px;
+}
+
+.sidebarMenu ul li:hover {
+  cursor: pointer;
+  background-color: #4d4848;
+  border-radius: 10px;
+}
+
+@media(max-width: 870px) {
+  .sidebarContainer {
+    display: none;
+  }
+}

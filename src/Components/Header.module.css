@@ -1,0 +1,70 @@
+.headerContainer {
+  background-color: rgb(14, 13, 13);
+  color: white;
+  min-height: 70px;
+  max-height: 75px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  border-bottom: 2px solid #4d4848;
+  border-left: 2px solid #4d4848;
+  flex: 1;
+}
+
+.creatorName {
+  font-size: 15px;
+}
+
+.actionItems {
+  margin-left: auto;
+  display: flex;
+  gap: 15px;
+}
+
+.upgradeItem {
+  font-size: 18px;
+  text-decoration: none;
+  color: white;
+}
+
+.upgradeItem:hover{
+  background-color: #4d4848;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+.shareItem {
+  font-size: 18px;
+  text-decoration: none;
+  color: white;
+}
+
+.shareItem:hover {
+  background-color: #4d4848;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+.pinItem {
+  font-size: 18px;
+  text-decoration: none;
+  color: white;
+}
+
+.pinItem:hover {
+  background-color: #4d4848;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+.deleteItem {
+  font-size: 18px;
+  text-decoration: none;
+  color: red;
+}
+
+.deleteItem:hover {
+  background-color: #4d4848;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
