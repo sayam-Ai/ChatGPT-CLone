@@ -31,7 +31,9 @@ export const ChatMessagesProvider = ({ children }) => {
     setIsLoading(true);
 
     try {
-      const response = await getAIResponse(updatedMessages);
+      const apiKey = localStorage.getItem("gemini_api_key");
+
+      const response = await getAIResponse(updatedMessages, apiKey);
 
       const newAssistantMessage = {
         id: crypto.randomUUID(),

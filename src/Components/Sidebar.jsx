@@ -8,6 +8,10 @@ import { ChatMessagesContext } from "../store/ChatMessagesProvider";
 
 const Sidebar = () => {
   const { newChatMessage } = useContext(ChatMessagesContext);
+  const changeApiKey = () => {
+    localStorage.removeItem("gemini_api_key");
+    window.location.reload();
+  };
   return (
     <>
       <div className={Styles.sidebarContainer}>
@@ -31,6 +35,9 @@ const Sidebar = () => {
             <li>Recents</li>
           </ul>
         </div>
+        <button className={Styles.changeApiKeyBtn} onClick={changeApiKey}>
+          Change API Key
+        </button>
       </div>
     </>
   );
